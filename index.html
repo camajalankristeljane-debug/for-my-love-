@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>For My Love ♡</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Arial,"Trebuchet MS",sans-serif}
+body{background:linear-gradient(145deg,#fff7f9,#ffe4eb);color:#684b53;overflow-x:hidden}
+.page{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:22px}
+.card{width:min(720px,94vw);background:#fffdfd;border:2px solid #f2bdc9;border-radius:28px;padding:28px 22px;box-shadow:0 14px 40px #c98a9b33;text-align:center}
+.hidden{display:none!important}
+h1{color:#a95d72;font-size:clamp(28px,7vw,42px);margin:10px 0}
+.sub{margin:0 0 22px;color:#8b6971}
+button{appearance:none;border:0;border-radius:999px;background:#f2a4b8;color:white;font-size:18px;padding:14px 30px;box-shadow:0 6px 0 #d9839a;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:active{transform:translateY(4px);box-shadow:0 2px 0 #d9839a}
+
+/* animated bunny */
+.bunny{position:relative;width:280px;height:260px;margin:0 auto 8px;animation:shake .7s ease-in-out infinite alternate}
+@keyframes shake{from{transform:rotate(-1deg) translateX(-2px)}to{transform:rotate(1deg) translateX(2px)}}
+.ear{position:absolute;top:0;width:58px;height:112px;background:#fff;border:3px solid #d7b8be;border-radius:50%;z-index:1}
+.ear:after{content:"";position:absolute;left:13px;top:16px;width:26px;height:72px;background:#ffd9e2;border-radius:50%}
+.e1{left:67px;transform:rotate(-8deg)}.e2{right:67px;transform:rotate(8deg)}
+.head{position:absolute;left:61px;top:52px;width:158px;height:132px;background:#fff;border:3px solid #d7b8be;border-radius:50%;z-index:2}
+.eye{position:absolute;top:52px;width:9px;height:13px;background:#62444b;border-radius:50%}.el{left:45px}.er{right:45px}
+.mouth{position:absolute;left:68px;top:72px;color:#a46b78;font-size:17px}
+.blush{position:absolute;top:73px;width:25px;height:10px;background:#ffd0db;border-radius:50%}.bl{left:17px}.br{right:17px}
+.heart{position:absolute;left:51px;top:112px;width:178px;height:151px;background:#f5a5b8;border-radius:20px;transform:rotate(-45deg);z-index:4;animation:heavy 1s ease-in-out infinite alternate;box-shadow:0 8px 15px #a95d7220}
+.heart:before,.heart:after{content:"";position:absolute;width:178px;height:151px;background:#f5a5b8;border-radius:50%}
+.heart:before{top:-88px;left:0}.heart:after{left:88px;top:0}
+@keyframes heavy{from{top:109px;transform:rotate(-45deg)}to{top:123px;transform:rotate(-42deg)}}
+.paw{position:absolute;top:146px;width:38px;height:55px;background:#fff;border:3px solid #d7b8be;border-radius:50%;z-index:5;animation:strain .7s ease-in-out infinite alternate}
+.pl{left:30px;transform:rotate(-18deg)}.pr{right:30px;transform:rotate(18deg)}
+@keyframes strain{to{top:154px}}
+.sweat{position:absolute;color:#78bde0;font-size:21px;z-index:6;animation:drop 1.1s infinite}
+.s1{left:35px;top:78px}.s2{right:28px;top:91px;animation-delay:.5s}
+@keyframes drop{0%,100%{opacity:.2;transform:translateY(0)}50%{opacity:1;transform:translateY(10px)}}
+
+/* letter */
+.letter{width:min(780px,94vw);background:#fffdf8;border:1px solid #ead6d8;border-radius:20px;padding:28px 22px;box-shadow:0 12px 35px #7a4b551f}
+.hanzi{text-align:center;color:#a85d70;font-size:24px;font-weight:700;margin:5px 0 10px}
+.translate{text-align:center;border:2px dashed #efb7c4;background:#fff7f9;border-radius:14px;padding:12px;color:#b5989f;margin-bottom:20px}
+.letter h2{text-align:center;color:#a85d70;font-size:24px}
+.music{text-align:center;background:#fff0f4;border:1px solid #f0c1cc;border-radius:16px;padding:14px;margin:22px 0}
+.music a{display:inline-block;margin-top:9px;color:#fff;background:#ee9fb4;padding:10px 18px;border-radius:999px;text-decoration:none}
+#typed p{font-size:16px;line-height:1.82;margin:0 0 18px}
+.caret{display:inline-block;width:2px;height:1em;background:#a85d70;vertical-align:-.15em;animation:blink .7s infinite}
+@keyframes blink{50%{opacity:0}}
+.closing{text-align:center;color:#a85d70;font-size:19px;line-height:1.6;margin-top:26px}
+</style>
+</head>
+<body>
+
+<section id="welcome" class="page">
+<div class="card">
+<div class="bunny" aria-label="white bunny struggling to carry a giant heart">
+<div class="ear e1"></div><div class="ear e2"></div>
+<div class="head"><span class="eye el"></span><span class="eye er"></span><span class="mouth">⌣</span><span class="blush bl"></span><span class="blush br"></span></div>
+<div class="heart"></div><div class="paw pl"></div><div class="paw pr"></div>
+<span class="sweat s1">💦</span><span class="sweat s2">💦</span>
+</div>
+<h1>hi, my love! ♡</h1>
+<p class="sub">i have a little something for you...</p>
+<button type="button" id="openBtn">click me! (｡•ㅅ•｡)♡</button>
+</div>
+</section>
+
+<section id="letterPage" class="page hidden">
+<article class="letter">
+<div class="hanzi">你好！相爱三十一个月快乐！</div>
+<div class="translate">♡ your turn — translate this part here ♡</div>
+<h2>Happy 31st Months of Love, my love ♡</h2>
+
+<div class="music">
+<div>🎵 A little song for you ♡</div>
+<a href="https://www.youtube.com/results?search_query=Moira+Dela+Torre+Ikaw+At+Ako" target="_blank" rel="noopener">♫ Ikaw At Ako — Moira Dela Torre</a>
+</div>
+
+<div id="typed"></div>
+
+<div class="closing">With lots of love.<br><strong>- Kristel 🤍</strong><br><br>Happy monthsary, my love. ♡</div>
+</article>
+</section>
+
+<script>
+(function(){
+const paragraphs=[
+`I just want to let you know that I am very grateful to have you in my life. You were such a blessing I never thought would last. We're very opposite, attitudes, personality, beliefs, almost in everything but according to Lang Leav, "We were two people who were completely opposite in everything, yet somehow we were exactly what the other needed." You are my peace when life became chaotic, my strength when I'm weak, my courage when I'm a coward. You've been there, sacrificing a lot to help me grow, personally and emotionally.`,
+`Our relationship was tested a lot of times yet we always held each other to never be apart. You helped me chase my dreams, support me, encourage me, and help me in every ways you know.`,
+`Thank you, really. You encourage me to pursue my dreams even if it means being away from you. You supported me even if it means it hurt you. You've been sacrificing a lot for me, for my dreams, for my future.`,
+`Thank you for all the things you gave, the time, attention, and especially the love.`,
+`I'm sorry for being selfish sometimes, for hurting you some other times, for being nonsense sometimes, for not understanding your situation.`,
+`I'm doing my very best to grow up, and I'm hoping that I'm doing well even when sometimes my actions and reactions are too shallow.`,
+`Know that I love you with all my heart. No one can ever replace you and no one will ever take your place. I love you for who you are, your gentle side, happy, angry, sad, naughty, and every side you've got. I love you, always and forever.`
+];
+
+let started=false;
+async function type(text){
+ const p=document.createElement("p");
+ const box=document.getElementById("typed");
+ box.appendChild(p);
+ for(let i=0;i<=text.length;i++){
+   p.innerHTML=text.slice(0,i)+'<span class="caret"></span>';
+   await new Promise(r=>setTimeout(r,16));
+ }
+ p.textContent=text;
+}
+async function open(){
+ if(started)return;
+ started=true;
+ document.getElementById("welcome").classList.add("hidden");
+ document.getElementById("letterPage").classList.remove("hidden");
+ window.scrollTo(0,0);
+ for(const text of paragraphs) await type(text);
+}
+document.getElementById("openBtn").addEventListener("click",open);
+})();
+</script>
+</body>
+</html>
